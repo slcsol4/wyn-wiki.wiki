@@ -1,10 +1,12 @@
 ## 概要図
-[APIアーキテクチャ-パワポ](https://github.com/DxPrometheusGo/dx_study_wiki/blob/main/API%E3%82%A2%E3%83%BC%E3%82%AD%E3%83%86%E3%82%AF%E3%83%81%E3%83%A3.pptx)  
-![APIアーキテクチャ-画像](https://github.com/DxPrometheusGo/dx_study_wiki/blob/main/API%E3%82%A2%E3%83%BC%E3%82%AD%E3%83%86%E3%82%AF%E3%83%81%E3%83%A3.jpg "APIアーキテクチャ-画像")
+![image](https://user-images.githubusercontent.com/83077586/204982287-00f029e5-4369-4ab7-83a0-717d1851312d.png)
+
+
 
 ## アーキテクチャについて
 [クリーンアーキテクチャ](https://gist.github.com/mpppk/609d592f25cab9312654b39f1b357c60)を目指す  
-各レイヤーに属するモジュールの責務を[単一責任の原則](https://www.ogis-ri.co.jp/otc/hiroba/others/OOcolumn/single-responsibility-principle.html)に従って分類わけしやすくするため、６層での管理を採用する
+各レイヤーに属するモジュールの責務を[単一責任の原則](https://www.ogis-ri.co.jp/otc/hiroba/others/OOcolumn/single-responsibility-principle.html)に従って分類わけしやすくするため、当レイヤーでの管理を採用する
+ールの責務を[単一責任の原則](https://www.ogis-ri.co.jp/otc/hiroba/others/OOcolumn/single-responsibility-principle.html)に従って分類わけしやすくするため、当レイヤーでの管理を採用する
 
 ## 各レイヤーの説明・責務の分類
 各レイヤーの説明および責務を記載する  
@@ -13,25 +15,16 @@
 * 外界
 * サービス・DB・UIなど
 
-### ～External Interface～
+## ～External Interface～
 * 外界との相互作用を担当する層
 * 業務ロジックは実装しない
 
-#### api-core層
-  * Out Side(クライアント)とのI/Fを担当する
-  * Restのルールに従って受け付けたリクエストを受け付けてcontrollerに引き渡す
+#### api-core層（今回は利用しない）
+* Out Side(クライアント)とのI/Fを担当する
+* Restのルールに従って受け付けたリクエストを受け付けてcontrollerに引き渡す
   * 認証・認可情報の処理を行う
-  * 責務
-    * apiのインタフェース
-
-#### mapper層
-  * Out Side(DB)とのI/Fを担当する
-  * DBアクセスのためのSQLが記載されたmapperファイル（XML）のインタフェース
-  * 責務
-    * DBのインタフェース
-
-### ～Interface Adaptor～
-* API内部と外部のデータ変換を行う
+* 責務
+  * apiのインタフェース
 
 #### db-lib層
 * データベースへのアクセスを管理する
@@ -49,6 +42,9 @@
   * insert, delete, update
     * entityをDBに反映する
 
+## ～Interface Adaptor～
+* API内部と外部のデータ変換を行う
+
 #### contoroller層
 * 業務ロジックを組み合わせて業務を実現する
 * request-model・response-modelをもつものもある
@@ -60,7 +56,7 @@
     * 依頼内容に応じた業務処理を実施する
 
 
-### ～Use case～
+## ～Use case～
 #### usecase層
 * 業務ロジックを担当する
 * 責務
@@ -74,7 +70,7 @@
   * Service
     * domain-modelの妥当性を検証する
 
-### ～Domain～
+## ～Domain～
 #### model層
 * アプリケーションのデータ構造（domain-model）を管理する
 * 責務
