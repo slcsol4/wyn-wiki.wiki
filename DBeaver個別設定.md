@@ -16,7 +16,7 @@
 - ドライバのプロパティの設定を確認する 
   - 「allowPublicKeyRetrieval」：true、「useSSL」：falseになっていたらOK
 　![image](https://user-images.githubusercontent.com/105488296/205192896-71d2b0bf-9cfe-4945-9f48-a02e39886c81.png)
-<img width="878" alt="image" src="https://user-images.githubusercontent.com/105488296/205192896-71d2b0bf-9cfe-4945-9f48-a02e39886c81.png">
+
 
 
 
