@@ -11,7 +11,9 @@
   - 権限を付与する  
   ※すべてのテーブルに対して、全ての権限を付与する  
   （本来はselect,deleteなど特定の権限のみ付与するのが望ましいが、今回はALLで）
-　![image](https://user-images.githubusercontent.com/105488296/205191067-d3877fa2-4409-4a0f-a628-d5d6a33e5bdc.png)
+　![image](https://user-images.githubusercontent.com/105488296/205192080-92a7a054-9408-45ac-8c5d-0180efb4fe78.png)
+
+
 
 
 　
