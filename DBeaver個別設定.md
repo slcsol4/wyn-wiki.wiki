@@ -2,4 +2,6 @@
 - sol4dbを作成する
   - 新しく作る　データベースより作成
 
-![image](https://user-images.githubusercontent.com/105488296/205187999-fe8d6283-3429-4c3d-9dde-4dbcbdbf0412.png)
+![image](https://user-images.githubusercontent.com/105488296/205189109-8fc6aa64-a5ee-494b-91c8-151804dc48d2.png)
+
+
