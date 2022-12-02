@@ -13,6 +13,12 @@
   （本来はselect,deleteなど特定の権限のみ付与するのが望ましいが、今回はALLで）
 　![image](https://user-images.githubusercontent.com/105488296/205192080-92a7a054-9408-45ac-8c5d-0180efb4fe78.png)
 
+- ドライバのプロパティの設定を確認する 
+  - 「allowPublicKeyRetrieval」：true、「useSSL」：falseになっていたらOK
+　![image](https://user-images.githubusercontent.com/105488296/205192896-71d2b0bf-9cfe-4945-9f48-a02e39886c81.png)
+<img width="878" alt="image" src="https://user-images.githubusercontent.com/105488296/205192896-71d2b0bf-9cfe-4945-9f48-a02e39886c81.png">
+
+
 
 
 
