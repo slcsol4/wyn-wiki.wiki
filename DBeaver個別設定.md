@@ -4,7 +4,8 @@
 　![image](https://user-images.githubusercontent.com/105488296/205189928-fa175eec-ef06-429b-ad92-84255d111d2e.png)
 
 - ユーザーを作成する
-  - 「新しく作る　ユーザー」をクリック、UserName:「ユーザー名（任意）」・Host：「localhost」・password：「（任意）」を指定
+  - 「新しく作る　ユーザー」をクリック、  
+      UserName:「ユーザー名（任意）」・Host：「localhost」・password：「（任意）」を指定
 　![image](https://user-images.githubusercontent.com/105488296/205190599-753ad57d-9e05-4daf-bb4f-3a316b30d9a4.png)
 
   - 権限を付与する  
