@@ -1,5 +1,12 @@
 ### データベース作成
-- localhostの接続を作るステップを追加★★
+- 新しい接続を作成する
+  - 「新しい接続」をクリック
+　　rootのパスワードを入力する
+　![image](https://user-images.githubusercontent.com/117802767/211716487-72d4de81-0112-444f-82aa-e50bedbbe0d6.png)
+  - 「テスト接続」をクリック
+  　ドライバをダウンロードして、正常に接続できることを確認
+  - 「終了」をクリック
+
 - sol4dbを作成する
   - 「新しく作る　データベース」をクリック、「sol4db」を作成
 　![image](https://user-images.githubusercontent.com/105488296/205189928-fa175eec-ef06-429b-ad92-84255d111d2e.png)
