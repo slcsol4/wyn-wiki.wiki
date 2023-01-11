@@ -10,11 +10,10 @@
 
 　→上記実行後、InteliJ起動時に、「-cleanで起動せよ」エラーで進めない場合は、以下の手順で進める。
 
-* 以下のパスのファイルをテキストエディタで編集ください。
-   （XXXXはご自身のID、バージョンは違う可能性あり。）
-　　　　C:\Users\XXXX\AppData\Roaming\JetBrains\IdeaIC2022.3\idea64.exe.vmoptions
+* 以下のパスのファイルをテキストエディタで編集ください。(XXXXはご自身のID、バージョンは違う可能性あり。）
+　　C:\Users\XXXX\AppData\Roaming\JetBrains\IdeaIC2022.3\idea64.exe.vmoptions
 
 * 下2行を#でコメントアウトします。
-　　　　-Xverify:none
-　　　　-javaagent:C:\Users\XXXX\AppData\Roaming\JetBrains\IdeaIC2022.3\jp.sourceforge.mergedoc.pleiades\pleiades.jar
+　　-Xverify:none
+　　-javaagent:C:\Users\XXXX\AppData\Roaming\JetBrains\IdeaIC2022.3\jp.sourceforge.mergedoc.pleiades\pleiades.jar
 
