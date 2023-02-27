@@ -3,7 +3,7 @@
 
 
 
-## アーキテクチャについて
+## ソフトウェアアーキテクチャについて
 [クリーンアーキテクチャ](https://gist.github.com/mpppk/609d592f25cab9312654b39f1b357c60)を目指す  
 各レイヤーに属するモジュールの責務を[単一責任の原則](https://www.ogis-ri.co.jp/otc/hiroba/others/OOcolumn/single-responsibility-principle.html)に従って分類わけしやすくするため、当レイヤーでの管理を採用する
 ールの責務を[単一責任の原則](https://www.ogis-ri.co.jp/otc/hiroba/others/OOcolumn/single-responsibility-principle.html)に従って分類わけしやすくするため、当レイヤーでの管理を採用する
